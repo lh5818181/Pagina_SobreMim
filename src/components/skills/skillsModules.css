@@ -1,0 +1,21 @@
+.skills {
+    width: 100%;
+    max-width: 1200px;
+    text-align: left;
+    margin: auto;
+  }
+  .section {
+    margin-bottom: 20px;
+  }
+  hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+  }
+  @media (max-width: 1024px) {
+    .section {
+      text-align: center;
+    }
+  }
+  
