@@ -1,3 +1,10 @@
+# Página Sobre Mim (antiga — Create React App + TypeScript)
+
+Página "sobre mim" do portfólio de Luis Henrique Vieira de Oliveira, com seções de apresentação e habilidades (framer-motion, react-icons). Versão antiga — o portfólio atual é o [Cyberfolio](https://cyberfolio-five.vercel.app/).
+
+---
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
